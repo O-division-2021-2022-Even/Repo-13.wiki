@@ -7,3 +7,8 @@ Welcome to Automatic playing cards shuffler/dealing machine project
 * USN-01fe21bec165
 * Roll no-1548
 * DOB-26/03/2003
+
+* Name-Samarth pai
+* USN- 01fe21bcs263
+* Roll no-1513
+* DOB-
