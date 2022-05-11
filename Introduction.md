@@ -3,7 +3,6 @@
 ### Student Information 
 Welcome to Automatic playing cards shuffler/dealing machine project 
 
-![Machine](https://m.media-amazon.com/images/I/611zK7pQM-L._SY355_.jpg) 
 
 |Sl.No|Student Name|Roll.No|USN|
 |-----|------------|-------|---|
