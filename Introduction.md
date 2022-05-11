@@ -1,7 +1,7 @@
 # Engineering exploration
 ## Course Project Data 
 ### Student Information 
-Welcome to Automatic playing cards shuffler/dealing machine project 
+Welcome to Automatic playing cards dealing machine project 
 
 
 |Sl.No|Student Name|Roll.No|USN|
