@@ -12,3 +12,10 @@ Welcome to Automatic playing cards dealing machine project
 |4|P.Vidula Vanmaye|1567|o1fe21bec185|
 
 # GUIDE: Mr. Prashant Udapudi
+# ABOUT ENGINEERING EXPLORATION :
+
+
+## Pertinent information gathering 
+### NEED STATEMENT
+Automatic playing card dealing machine
+Description :save time and hassle  of dealing and get straight to playing your hand by using automatic card dealing machine . With using this machine you can completely deal one or more decks of playing cards in just few seconds . Spend more time playing and less time dealing.
