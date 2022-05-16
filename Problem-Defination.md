@@ -1,3 +1,10 @@
+ 1. **Need statement**: Automatic playing card dealing machine.
+
+ 2.**Designers**: Prateek,Samarth,Jyoti,Vidula
+
+ 3. **Client**: Mr.Prashant Udapudi
+
+
 |Sl.No|Questions|Answers|Obective/Constraint/Functions|
 |-----|---------|-------|-----------------------------|
 |1.|Is it automatic or semiautomatic?|Semi-automatic|Objective|
@@ -20,6 +27,9 @@
 |2.|machine should be portable|
 |3.|machine should be electrical based|
 
+ **Problem definition 1.1**: Design a automatic card dealing machine,which is semi automatic ,
+it should be portable and user friendly ,it runs through electric current.
+
 ## IDENTIFYING CONSTRAINTS:
 |Sl.No|Constraints|
 |-----|-----------|
@@ -30,9 +40,13 @@
 |5.|Minimum number of players should be 2|
 |6.|Machine should be durable for 3 years|
 
+**Problem defination1.2**: Design a automatic card dealing machine ,which is semi automatic ,it should be portable and user friendly ,it runs through electric current. Machine should be light weight ,it should not exceed 1.5 1.5 1.5 feet ,complete dealing of cards must not exceed 2 min,to build the machine budget should not exceed Rs.3000.
+
 ## IDENTIFYING FUNCTIONS:
 |Sl.No|Functions|
 |-----|---------|
 |1.|Reading maximum number of players|
 |2.|Machine should sense the cards|
 |3.|Alerting after distributing the cards|
+
+**Problem definition 1.3**: Design a automatic card dealing machine ,which is semi automatic ,it should be portable and user friendly ,it runs through electric current. Machine should be light weight ,it should not exceed 1.5 1.5 1.5 feet ,complete dealing of cards must not exceed 2 min,to build the machine budget should not exceed Rs.3000. Machine should indicate after dealing process is completed , it should read maximum number of players and should also sense the card .
