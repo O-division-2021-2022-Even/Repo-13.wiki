@@ -49,4 +49,4 @@ it should be portable and user friendly ,it runs through electric current.
 |2.|Machine should sense the cards|
 |3.|Alerting after distributing the cards|
 
-**Problem definition 1.3**: Design a automatic card dealing machine ,which is semi automatic ,it should be portable and user friendly ,it runs through electric current. Machine should be light weight ,it should not exceed 1.5 1.5 1.5 feet ,complete dealing of cards must not exceed 2 min,to build the machine budget should not exceed Rs.3000. Machine should indicate after dealing process is completed , it should read maximum number of players and should also sense the card .
+**Problem definition 1.3**: Design a automatic card dealing machine ,which is semi automatic ,it should be portable and user friendly ,it runs through electric current. Machine should be light weight ,it should not exceed 1.5 1.5 1.5 feet ,complete dealing of cards must not exceed 2 min,to build the machine budget should not exceed Rs.3000. Machine should indicate after dealing process is completed , it should read maximum number of players and should also sense the card.
